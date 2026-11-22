@@ -1,4 +1,5 @@
 patch:
+  "status_icon/show": false
   "style/candidate_list_layout": linear
   "style/color_scheme": wechat_light
   "preset_color_schemes/+":
