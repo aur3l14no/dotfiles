@@ -2,7 +2,7 @@ export const hyper: string[] = ["ctrl", "command", "option"];
 export const superMods: string[] = ["ctrl", "command", "option", "shift"];
 
 export const key2App: readonly [key: string, bundleID: string][] = [
-  ["0", "com.tencent.xinWeChat"],
+  ["0", "sh.the.wx-web"],
   ["9", "ru.keepcoder.Telegram"],
   ["8", "com.t3tools.t3code"],
   // ["9", "com.google.Chrome.app.ibblmnobmgdmpoeblocemifbpglakpoi"], // Telegram
